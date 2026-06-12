@@ -1,0 +1,10 @@
+{
+  "discord_token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+  "owner_discord_id": 0,
+  "rcon_host": "donutsmp.net",
+  "rcon_port": 25575,
+  "rcon_password": "YOUR_RCON_PASSWORD",
+  "audit_channel_id": 0,
+  "max_amount_per_transaction": 1000000,
+  "max_transactions_per_hour": 100
+}
